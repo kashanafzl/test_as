@@ -1,0 +1,64 @@
+
+
+
+
+.fristclass{
+    color: red;
+    font-size: 100px;
+    text-align: end;
+    background-color: antiquewhite;
+    border: 2px solid red;
+}
+
+
+.otherclass{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+
+#theid{
+    color: blue;
+    font-size: 50px;
+    text-align: center;
+    background-color: yellow;
+    border: 2px solid blue;
+}
+
+#xyx{
+    font-size: 100px;
+    color: green;
+}
+
+
+
+
+.margindiv{
+    background-color: red;
+    height: 200px;
+    width: 400px;
+    margin-left: 300px;
+}
+
+.paddingdiv{
+    background-color: blue;
+    height: 200px;
+    width: 400px;
+    /* margin-left: 300px;
+    margin-top: 200px; */
+    padding-left: 300px;
+}
+
+
+
+.paddingdiv2{
+    background-color: rgb(187, 187, 201);
+    /* padding-left: 200px;
+    padding-right: 200px; */
+    
+    /* padding: 20px; */
+    /* padding-inline: 40px;
+    padding-block: 40px; */
+    /* padding-top: 40px;
+    padding-bottom: 40px; */
+}
